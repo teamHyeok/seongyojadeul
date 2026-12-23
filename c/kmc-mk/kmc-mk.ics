@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:감리회 선교사자녀 장학생
+BEGIN:VEVENT
+UID:kmc-mk-close-20270108@mission.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:접수 마감: 감리회 선교사자녀 장학생
+DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
+ b5%ad-%ea%b2%8c%ec%8b%9c%ed%8c%90?mode=detail&pid=198119\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

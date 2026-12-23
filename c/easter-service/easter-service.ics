@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:한국교회 부활절 연합예배
+BEGIN:VEVENT
+UID:easter-service-day-20270328@mission.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:한국교회 부활절 연합예배
+DESCRIPTION:http://www.igoodnews.net/news/articleView.html?idxno=83094\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

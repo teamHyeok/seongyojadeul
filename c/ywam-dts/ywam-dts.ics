@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:예수전도단 카이로스 DTS
+BEGIN:VEVENT
+UID:ywam-dts-close-20261226@mission.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:접수 마감: 예수전도단 카이로스 DTS
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
