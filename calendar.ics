@@ -8,7 +8,7 @@ UID:ywam-dts-close-20261226@mission.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:접수 마감: 예수전도단 카이로스 DTS
+SUMMARY:접수 마감: 예수전도단 DTS (카이로스)
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
   바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
@@ -19,8 +19,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:접수 시작: ACTS 선교학 학위과정
-DESCRIPTION:https://krim.org\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+DESCRIPTION:https://www.acts.ac.kr/modules/board/bd_list.asp?id=grad_adm_
+ notice&left=admission1_1\n날짜는 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -40,8 +41,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:접수 마감: ACTS 선교학 학위과정
-DESCRIPTION:https://krim.org\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+DESCRIPTION:https://www.acts.ac.kr/modules/board/bd_list.asp?id=grad_adm_
+ notice&left=admission1_1\n날짜는 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -52,6 +54,28 @@ DTEND;VALUE=DATE:20270110
 SUMMARY:접수 마감: 온라인 야간 BEDTC
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=seminar\n날
  짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kmc-review-open-20270114@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:접수 시작: 감리회 선교사 인준심사 (서류)
+DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
+ b5%ad-%ea%b2%8c%ec%8b%9c%ed%8c%90?mode=detail&pid=198367\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kmc-review-close-20270114@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:접수 마감: 감리회 선교사 인준심사 (서류)
+DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
+ b5%ad-%ea%b2%8c%ec%8b%9c%ed%8c%90?mode=detail&pid=198367\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -95,6 +119,16 @@ DESCRIPTION:http://www.ccmstar.co.kr\n날짜는 바뀔 수 있어요. 공
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ywam-dts-close-20270228@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:접수 마감: 예수전도단 DTS (홍천 1차)
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pastor-dts-close-20270228@mission.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270228
@@ -122,6 +156,26 @@ DTEND;VALUE=DATE:20270329
 SUMMARY:한국교회 부활절 연합예배
 DESCRIPTION:http://www.igoodnews.net/news/articleView.html?idxno=83094\n
  날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ywam-dts-close-20270328@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:접수 마감: 예수전도단 DTS (홍천 2차)
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:missionkorea-open-20270401@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:접수 시작: 선교한국대회
+DESCRIPTION:https://missionkorea.org\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -200,8 +254,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20280703
 DTEND;VALUE=DATE:20280708
 SUMMARY:제주선교대회 JEMI2028
-DESCRIPTION:http://www.igoodnews.net/news/articleView.html?idxno=85528\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+DESCRIPTION:https://jemi2028.org\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20280703
 DTEND;VALUE=DATE:20280708
 SUMMARY:제주선교대회 JEMI2028
-DESCRIPTION:http://www.igoodnews.net/news/articleView.html?idxno=85528\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+DESCRIPTION:https://jemi2028.org\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

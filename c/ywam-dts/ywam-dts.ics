@@ -2,13 +2,33 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:예수전도단 카이로스 DTS
+X-WR-CALNAME:예수전도단 DTS
 BEGIN:VEVENT
 UID:ywam-dts-close-20261226@mission.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:접수 마감: 예수전도단 카이로스 DTS
+SUMMARY:접수 마감: 예수전도단 DTS (카이로스)
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ywam-dts-close-20270228@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:접수 마감: 예수전도단 DTS (홍천 1차)
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ywam-dts-close-20270328@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:접수 마감: 예수전도단 DTS (홍천 2차)
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
   바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
