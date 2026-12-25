@@ -12,6 +12,11 @@ SUMMARY:접수 마감: 예수전도단 DTS (카이로스)
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
   바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 예수전도단 DTS (카이로스)
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ywam-dts-close-20270228@mission.gadeul
@@ -22,6 +27,11 @@ SUMMARY:접수 마감: 예수전도단 DTS (홍천 1차)
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
   바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 예수전도단 DTS (홍천 1차)
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ywam-dts-close-20270328@mission.gadeul
@@ -32,5 +42,10 @@ SUMMARY:접수 마감: 예수전도단 DTS (홍천 2차)
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
   바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 예수전도단 DTS (홍천 2차)
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

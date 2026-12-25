@@ -12,5 +12,10 @@ SUMMARY:접수 마감: 바울선교회 장기선교사
 DESCRIPTION:https://www.bauri.org/sub.php?menu_number=538\n날짜는 바
  뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 바울선교회 장기선교사
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
