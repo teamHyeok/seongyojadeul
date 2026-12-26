@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:세계기도일
 DESCRIPTION:https://www.wdpic.org/centennial2027\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
+ ngyojadeul.com/c/world-prayer-day/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:세계기도일
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:세계기도일

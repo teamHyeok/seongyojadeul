@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SIM Be n Go 선교훈련
+BEGIN:VEVENT
+UID:sim-bengo-look-2027@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:SIM Be n Go 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.11.30에 접수를 마감했어요.\nhtt
+ ps://www.simkorea.org/sim-korea-%ed%94%84%eb%a1%9c%ea%b7%b8%eb%9e%a8/\n
+ 정리한 쪽: https://seongyojadeul.com/c/sim-bengo/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SIM Be n Go 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

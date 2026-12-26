@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:홀팸 리프레시 캠프
+BEGIN:VEVENT
+UID:holfam-camp-look-2027@mission.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:홀팸 리프레시 캠프 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.2.26에 열렸어요.\nhttp://www.igoodn
+ ews.net/news/articleView.html?idxno=82885\n정리한 쪽: https://seongy
+ ojadeul.com/c/holfam-camp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:홀팸 리프레시 캠프 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

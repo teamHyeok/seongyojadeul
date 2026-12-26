@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SFC 겨울중고생대회
+BEGIN:VEVENT
+UID:sfc-winter-youth-day-20270112-8@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270116
+SUMMARY:SFC 겨울중고생대회 (경북서부 · 경북중부 · 대구
+ 동부)
+DESCRIPTION:경북청소년수련원\nhttps://sfc.or.kr/notice/121417\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/sfc-winter-youth/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울중고생대회 (경북서부 · 경북중부 · 
+ 대구동부)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울중고생대회 (경북서부 · 경북중부 · 
+ 대구동부)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

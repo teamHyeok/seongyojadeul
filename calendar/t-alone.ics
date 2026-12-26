@@ -10,7 +10,8 @@ DTSTART:20270103T060000Z
 DTEND:20270103T063000Z
 SUMMARY:신청 마감: 지구촌교회 신년기도 세미나
 DESCRIPTION:https://www.jiguchon.or.kr/bbs/board.php?bo_table=G02&wr_id=1
- 200\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 200\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://seongyojadeul.com/c/jiguchon-prayer/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -20,7 +21,8 @@ DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:신년 알파산상성회
 DESCRIPTION:https://www.prok.org/Board/Detail/238982/654256\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/alpha-prayer/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -30,7 +32,8 @@ DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:신청 마감: H-UNITY 청소년 · 청년 캠프
 DESCRIPTION:https://www.nocutnews.co.kr/news/6623725\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/h-unity/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -40,7 +43,8 @@ DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:지구촌교회 신년기도 세미나
 DESCRIPTION:https://www.jiguchon.or.kr/bbs/board.php?bo_table=G02&wr_id=1
- 200\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 200\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://seongyojadeul.com/c/jiguchon-prayer/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -50,7 +54,19 @@ DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:H-UNITY 청소년 · 청년 캠프
 DESCRIPTION:https://www.nocutnews.co.kr/news/6623725\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/h-unity/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:visioncamp-youth-close-20270113@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270113T140000Z
+DTEND:20270113T143000Z
+SUMMARY:신청 마감: 비전캠프 청소년
+DESCRIPTION:https://www.visioncamp.com/youth/overview\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-youth/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -60,7 +76,19 @@ DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270117
 SUMMARY:비전캠프 청소년
 DESCRIPTION:https://www.visioncamp.com/youth/overview\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:visioncamp-youth-close-20270117@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270117T140000Z
+DTEND:20270117T143000Z
+SUMMARY:신청 마감: 비전캠프 청소년
+DESCRIPTION:https://www.visioncamp.com/youth/overview\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-youth/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -70,7 +98,19 @@ DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270121
 SUMMARY:비전캠프 청소년
 DESCRIPTION:https://www.visioncamp.com/youth/overview\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:visioncamp-young-close-20270120@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270120T140000Z
+DTEND:20270120T143000Z
+SUMMARY:신청 마감: 비전캠프 청년
+DESCRIPTION:https://www.visioncamp.com/young-adults/overview\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/visioncamp-young/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -80,7 +120,19 @@ DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270124
 SUMMARY:비전캠프 청년
 DESCRIPTION:https://www.visioncamp.com/young-adults/overview\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/visioncamp-young/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:visioncamp-youth-close-20270125@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270125T140000Z
+DTEND:20270125T143000Z
+SUMMARY:신청 마감: 비전캠프 청소년
+DESCRIPTION:https://www.visioncamp.com/youth/overview\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-youth/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -90,7 +142,19 @@ DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270129
 SUMMARY:비전캠프 청소년
 DESCRIPTION:https://www.visioncamp.com/youth/overview\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:visioncamp-youth-close-20270127@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270127T140000Z
+DTEND:20270127T143000Z
+SUMMARY:신청 마감: 비전캠프 청소년
+DESCRIPTION:https://www.visioncamp.com/youth/overview\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-youth/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -100,7 +164,8 @@ DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270131
 SUMMARY:비전캠프 청소년
 DESCRIPTION:https://www.visioncamp.com/youth/overview\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-youth/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -111,7 +176,7 @@ DTEND:20270205T093000Z
 SUMMARY:신청 마감: IVF 청소년 겨울캠프
 DESCRIPTION:https://www.ivf.or.kr/board/bbs/board.php?bo_table=3_story_4&
  wr_id=114\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/ivf-youth-camp/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -122,7 +187,7 @@ DTEND;VALUE=DATE:20270218
 SUMMARY:IVF 청소년 겨울캠프
 DESCRIPTION:https://www.ivf.or.kr/board/bbs/board.php?bo_table=3_story_4&
  wr_id=114\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/ivf-youth-camp/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

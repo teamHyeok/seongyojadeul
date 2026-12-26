@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:KOICA 글로벌협력의사
+BEGIN:VEVENT
+UID:koica-doctor-look-2027@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:KOICA 글로벌협력의사 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.21에 접수를 시작했어요.\nhtt
+ ps://kov.koica.go.kr/recruit/notice.koica\n정리한 쪽: https://seongy
+ ojadeul.com/c/koica-doctor/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KOICA 글로벌협력의사 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

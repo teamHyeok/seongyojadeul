@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:OM 단기선교사
+BEGIN:VEVENT
+UID:om-short-look-2027@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:OM 단기선교사 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.31에 접수를 마감했어요.\nhtt
+ ps://missionkorea.org/portfolio-items/%ed%95%9c%ea%b5%adom_%ec%98%a4%ec%
+ 97%a0-%ec%84%a0%ea%b5%90%ec%82%ac-%eb%aa%a8%ec%a7%91/\n정리한 쪽: ht
+ tps://seongyojadeul.com/c/om-short/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OM 단기선교사 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -10,7 +10,8 @@ DTSTART:20270103T060000Z
 DTEND:20270103T063000Z
 SUMMARY:신청 마감: 지구촌교회 신년기도 세미나
 DESCRIPTION:https://www.jiguchon.or.kr/bbs/board.php?bo_table=G02&wr_id=1
- 200\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 200\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://seongyojadeul.com/c/jiguchon-prayer/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -20,7 +21,8 @@ DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:신년 알파산상성회
 DESCRIPTION:https://www.prok.org/Board/Detail/238982/654256\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/alpha-prayer/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -31,7 +33,8 @@ DTEND;VALUE=DATE:20270105
 SUMMARY:접수 시작: ACTS 선교학 학위과정
 DESCRIPTION:https://www.acts.ac.kr/modules/board/bd_list.asp?id=grad_adm_
  notice&left=admission1_1\n날짜는 바뀔 수 있어요. 공식 안내
- 를 확인하세요.
+ 를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/acts-de
+ gree/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -42,7 +45,8 @@ DTEND;VALUE=DATE:20270109
 SUMMARY:접수 마감: ACTS 선교학 학위과정
 DESCRIPTION:https://www.acts.ac.kr/modules/board/bd_list.asp?id=grad_adm_
  notice&left=admission1_1\n날짜는 바뀔 수 있어요. 공식 안내
- 를 확인하세요.
+ 를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/acts-de
+ gree/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -52,7 +56,8 @@ DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:지구촌교회 신년기도 세미나
 DESCRIPTION:https://www.jiguchon.or.kr/bbs/board.php?bo_table=G02&wr_id=1
- 200\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 200\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://seongyojadeul.com/c/jiguchon-prayer/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -62,7 +67,8 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:접수 마감: GMS 선교사훈련원(GMTI)
 DESCRIPTION:https://gms.kr/bbs/board.php?bo_table=444\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/gmti/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -73,7 +79,7 @@ DTEND:20270205T093000Z
 SUMMARY:신청 마감: IVF 청소년 겨울캠프
 DESCRIPTION:https://www.ivf.or.kr/board/bbs/board.php?bo_table=3_story_4&
  wr_id=114\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/ivf-youth-camp/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -84,7 +90,7 @@ DTEND;VALUE=DATE:20270218
 SUMMARY:IVF 청소년 겨울캠프
 DESCRIPTION:https://www.ivf.or.kr/board/bbs/board.php?bo_table=3_story_4&
  wr_id=114\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/ivf-youth-camp/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -94,7 +100,8 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:월드미션 원데이캠프
 DESCRIPTION:https://wmcamp.net/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/w
+ m-oneday/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -104,7 +111,8 @@ DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:월드미션 원데이캠프
 DESCRIPTION:https://wmcamp.net/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/w
+ m-oneday/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -114,7 +122,8 @@ DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:접수 마감: 서울 목회자 DTS
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://seongyojadeul.com/c/pastor-dts/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -124,7 +133,8 @@ DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:월드미션 원데이캠프
 DESCRIPTION:https://wmcamp.net/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/w
+ m-oneday/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

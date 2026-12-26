@@ -5,13 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:젠라이트 청소년 영성수련회
 BEGIN:VEVENT
 UID:zenlight-camp-close-20261231@mission.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:신청 마감: 젠라이트 청소년 영성수련회
 DESCRIPTION:https://blog.naver.com/genlight\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://seongyoja
+ deul.com/c/zenlight-camp/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 젠라이트 청소년 영성수련회
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:신청 마감: 젠라이트 청소년 영성수련회
@@ -20,13 +26,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zenlight-camp-day-20270111@mission.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:젠라이트 청소년 영성수련회
 DESCRIPTION:https://blog.naver.com/genlight\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://seongyoja
+ deul.com/c/zenlight-camp/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:젠라이트 청소년 영성수련회
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:젠라이트 청소년 영성수련회

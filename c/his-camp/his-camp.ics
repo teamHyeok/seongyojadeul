@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:물댐교회 히즈캠프
+BEGIN:VEVENT
+UID:his-camp-look-2027@mission.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:물댐교회 히즈캠프 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.8.3에 열렸어요.\nhttps://www.baptis
+ tnews.co.kr/news/article.html?no=20331\n정리한 쪽: https://seongyoja
+ deul.com/c/his-camp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:물댐교회 히즈캠프 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

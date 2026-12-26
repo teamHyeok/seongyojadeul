@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:백석총회 전국교회 사모세미나
+BEGIN:VEVENT
+UID:baekseok-samo-look-2027@mission.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:백석 사모세미나 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.6.8에 열렸어요.\nhttps://www.pgak.n
+ et\n정리한 쪽: https://seongyojadeul.com/c/baekseok-samo/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:백석 사모세미나 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

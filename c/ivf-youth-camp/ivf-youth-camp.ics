@@ -11,17 +11,17 @@ DTEND:20270205T093000Z
 SUMMARY:신청 마감: IVF 청소년 겨울캠프
 DESCRIPTION:https://www.ivf.or.kr/board/bbs/board.php?bo_table=3_story_4&
  wr_id=114\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/ivf-youth-camp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:신청 마감: IVF 청소년 겨울캠프
-TRIGGER:-P1D
+TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:신청 마감: IVF 청소년 겨울캠프
-TRIGGER:-PT30M
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -32,8 +32,13 @@ DTEND;VALUE=DATE:20270218
 SUMMARY:IVF 청소년 겨울캠프
 DESCRIPTION:https://www.ivf.or.kr/board/bbs/board.php?bo_table=3_story_4&
  wr_id=114\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/ivf-youth-camp/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IVF 청소년 겨울캠프
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:IVF 청소년 겨울캠프

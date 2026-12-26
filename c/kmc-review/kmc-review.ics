@@ -11,7 +11,8 @@ DTEND;VALUE=DATE:20270115
 SUMMARY:접수 시작: 감리회 선교사 인준심사 (서류)
 DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
  b5%ad-%ea%b2%8c%ec%8b%9c%ed%8c%90?mode=detail&pid=198367\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/kmc-review/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -27,8 +28,14 @@ DTEND;VALUE=DATE:20270115
 SUMMARY:접수 마감: 감리회 선교사 인준심사 (서류)
 DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
  b5%ad-%ea%b2%8c%ec%8b%9c%ed%8c%90?mode=detail&pid=198367\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/kmc-review/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 감리회 선교사 인준심사 (서류)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 감리회 선교사 인준심사 (서류)

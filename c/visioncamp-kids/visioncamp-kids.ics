@@ -4,14 +4,41 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:비전캠프 키즈
 BEGIN:VEVENT
+UID:visioncamp-kids-close-20270123@mission.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270123T140000Z
+DTEND:20270123T143000Z
+SUMMARY:신청 마감: 비전캠프 키즈
+DESCRIPTION:https://www.visioncamp.com/kids/overview\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-kids/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 비전캠프 키즈
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 비전캠프 키즈
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:visioncamp-kids-day-20270124@mission.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270127
 SUMMARY:비전캠프 키즈
 DESCRIPTION:https://www.visioncamp.com/kids/overview\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-kids/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:비전캠프 키즈
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:비전캠프 키즈

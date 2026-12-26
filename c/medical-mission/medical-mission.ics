@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:한국의료선교대회
+BEGIN:VEVENT
+UID:medical-mission-look-2027@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:한국의료선교대회 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2025.6.5에 열렸어요.\nhttp://www.igoodne
+ ws.net/news/articleList.html?sc_area=T&view_type=sm&sc_word=%EC%9D%98%EB
+ %A3%8C%EC%84%A0%EA%B5%90%EB%8C%80%ED%9A%8C\n정리한 쪽: https://seong
+ yojadeul.com/c/medical-mission/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:한국의료선교대회 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

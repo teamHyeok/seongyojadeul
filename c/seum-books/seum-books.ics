@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:세움북스 신춘문예
+BEGIN:VEVENT
+UID:seum-books-look-2027@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:세움북스 신춘문예 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2024.5.31에 접수를 마감했어요.\nhttp
+ ://www.igoodnews.net/news/articleView.html?idxno=81457\n정리한 쪽: h
+ ttps://seongyojadeul.com/c/seum-books/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:세움북스 신춘문예 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

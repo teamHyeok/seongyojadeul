@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:기독공보 기독문화대상
+BEGIN:VEVENT
+UID:pck-award-look-2027@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:기독문화대상 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.3에 접수를 마감했어요.\nhttps
+ ://pckworld.com/category.php?category=%EC%82%AC%EA%B3%A0\n정리한 쪽:
+  https://seongyojadeul.com/c/pck-award/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:기독문화대상 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:한국교회 부활절 연합예배
 DESCRIPTION:http://www.igoodnews.net/news/articleView.html?idxno=83094\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/easter-service/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:한국교회 부활절 연합예배
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:한국교회 부활절 연합예배

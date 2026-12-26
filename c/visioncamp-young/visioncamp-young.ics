@@ -4,14 +4,41 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:비전캠프 청년
 BEGIN:VEVENT
+UID:visioncamp-young-close-20270120@mission.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270120T140000Z
+DTEND:20270120T143000Z
+SUMMARY:신청 마감: 비전캠프 청년
+DESCRIPTION:https://www.visioncamp.com/young-adults/overview\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/visioncamp-young/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 비전캠프 청년
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 비전캠프 청년
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:visioncamp-young-day-20270121@mission.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270124
 SUMMARY:비전캠프 청년
 DESCRIPTION:https://www.visioncamp.com/young-adults/overview\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/visioncamp-young/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:비전캠프 청년
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:비전캠프 청년

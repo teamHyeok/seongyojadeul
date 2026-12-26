@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:예성 전국청소년 연합수련회
+BEGIN:VEVENT
+UID:yesung-youth-look-2027@mission.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:예성 청소년수련회 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.8.3에 열렸어요.\nhttps://www.sungky
+ ul.org\n정리한 쪽: https://seongyojadeul.com/c/yesung-youth/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예성 청소년수련회 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:백석총회 목회자 영성대회
+BEGIN:VEVENT
+UID:baekseok-pastor-look-2027@mission.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:백석총회 목회자 영성대회 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.11.25에 신청을 마감했어요.\nhtt
+ ps://www.pgak.net/www.contents.asp?id=sub03_05_new2&layout=board&skin=ba
+ sic&ext=list.asp&boardid=D2F84\n정리한 쪽: https://seongyojadeul.com
+ /c/baekseok-pastor/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:백석총회 목회자 영성대회 신청 열렸는지 보
+ 기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -10,7 +10,8 @@ DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:접수 시작: 씨씨엠스타(CCMSTAR)
 DESCRIPTION:http://www.ccmstar.co.kr\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com
+ /c/ccmstar/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -25,8 +26,14 @@ DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:접수 마감: 씨씨엠스타(CCMSTAR)
 DESCRIPTION:http://www.ccmstar.co.kr\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com
+ /c/ccmstar/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 씨씨엠스타(CCMSTAR)
+TRIGGER:-P13DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 씨씨엠스타(CCMSTAR)

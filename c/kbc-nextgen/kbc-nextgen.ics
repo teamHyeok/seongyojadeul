@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:침례교 다음세대 연합캠프
+BEGIN:VEVENT
+UID:kbc-nextgen-look-2027@mission.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:침례교 다음세대 연합캠프 새 날짜 나왔는지 보
+ 기
+DESCRIPTION:지난번에는 2026.7.15에 열렸어요.\nhttps://www.korea
+ baptist.or.kr/Board/Detail/21315/570236\n정리한 쪽: https://seongyoj
+ adeul.com/c/kbc-nextgen/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:침례교 다음세대 연합캠프 새 날짜 나왔는지 
+ 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

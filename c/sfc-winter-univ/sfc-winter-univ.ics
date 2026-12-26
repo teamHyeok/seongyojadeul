@@ -4,32 +4,170 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:SFC 겨울 대학생대회
 BEGIN:VEVENT
-UID:sfc-winter-univ-day-20261228@mission.gadeul
-DTSTAMP:20261225T000000Z
+UID:sfc-winter-univ-day-20261228-0@mission.gadeul
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270101
-SUMMARY:SFC 겨울 대학생대회
-DESCRIPTION:https://sfc.or.kr/notice/121441\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+SUMMARY:SFC 겨울 대학생대회 (경남)
+DESCRIPTION:창원 가음정교회\nhttps://sfc.or.kr/notice/121441\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/sfc-winter-univ/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:SFC 겨울 대학생대회
+DESCRIPTION:SFC 겨울 대학생대회 (경남)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (경남)
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sfc-winter-univ-day-20270105@mission.gadeul
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270110
-SUMMARY:SFC 겨울 대학생대회
-DESCRIPTION:https://sfc.or.kr/notice/121441\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+UID:sfc-winter-univ-day-20261228-1@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:SFC 겨울 대학생대회 (경동 · 울산)
+DESCRIPTION:세계로기도원\nhttps://sfc.or.kr/notice/121441\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://seongyojadeul.com/c/sfc-winter-univ/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:SFC 겨울 대학생대회
+DESCRIPTION:SFC 겨울 대학생대회 (경동 · 울산)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (경동 · 울산)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sfc-winter-univ-day-20261228-2@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:SFC 겨울 대학생대회 (김해)
+DESCRIPTION:김해주안교회\nhttps://sfc.or.kr/notice/121441\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://seongyojadeul.com/c/sfc-winter-univ/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (김해)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (김해)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sfc-winter-univ-day-20261228-3@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:SFC 겨울 대학생대회 (부산 · 제주)
+DESCRIPTION:고신대 영도캠퍼스\nhttps://sfc.or.kr/notice/121441\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/sfc-winter-univ/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (부산 · 제주)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (부산 · 제주)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sfc-winter-univ-day-20261228-4@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:SFC 겨울 대학생대회 (서울 · 경기)
+DESCRIPTION:수원 합동신학대학원\nhttps://sfc.or.kr/notice/121441
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/sfc-winter-univ/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (서울 · 경기)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (서울 · 경기)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sfc-winter-univ-day-20261228-5@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:SFC 겨울 대학생대회 (전라)
+DESCRIPTION:광주은광교회\nhttps://sfc.or.kr/notice/121441\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://seongyojadeul.com/c/sfc-winter-univ/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (전라)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (전라)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sfc-winter-univ-day-20261228-6@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:SFC 겨울 대학생대회 (충청)
+DESCRIPTION:천안 고려신학대학원\nhttps://sfc.or.kr/notice/121441
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/sfc-winter-univ/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (충청)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (충청)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sfc-winter-univ-day-20270105-7@mission.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270110
+SUMMARY:SFC 겨울 대학생대회 (대구 · 경북)
+DESCRIPTION:창녕 전국여전도회관\nhttps://sfc.or.kr/notice/121441
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/sfc-winter-univ/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (대구 · 경북)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SFC 겨울 대학생대회 (대구 · 경북)
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT

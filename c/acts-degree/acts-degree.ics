@@ -11,7 +11,8 @@ DTEND;VALUE=DATE:20270105
 SUMMARY:접수 시작: ACTS 선교학 학위과정
 DESCRIPTION:https://www.acts.ac.kr/modules/board/bd_list.asp?id=grad_adm_
  notice&left=admission1_1\n날짜는 바뀔 수 있어요. 공식 안내
- 를 확인하세요.
+ 를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/acts-de
+ gree/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -27,8 +28,14 @@ DTEND;VALUE=DATE:20270109
 SUMMARY:접수 마감: ACTS 선교학 학위과정
 DESCRIPTION:https://www.acts.ac.kr/modules/board/bd_list.asp?id=grad_adm_
  notice&left=admission1_1\n날짜는 바뀔 수 있어요. 공식 안내
- 를 확인하세요.
+ 를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/acts-de
+ gree/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: ACTS 선교학 학위과정
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: ACTS 선교학 학위과정

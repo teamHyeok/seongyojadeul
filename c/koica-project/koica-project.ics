@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:KOICA 프로젝트 봉사단
+BEGIN:VEVENT
+UID:koica-project-look-2027@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:KOICA 봉사단 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.29에 접수를 시작했어요.\nhttp
+ s://kov.koica.go.kr/recruit/notice.koica\n정리한 쪽: https://seongyo
+ jadeul.com/c/koica-project/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KOICA 봉사단 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

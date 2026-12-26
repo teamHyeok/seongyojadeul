@@ -10,7 +10,8 @@ DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:접수 마감: 예수전도단 DTS (카이로스)
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://seongyojadeul.com/c/ywam-dts/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -21,7 +22,8 @@ DTEND;VALUE=DATE:20270105
 SUMMARY:접수 시작: ACTS 선교학 학위과정
 DESCRIPTION:https://www.acts.ac.kr/modules/board/bd_list.asp?id=grad_adm_
  notice&left=admission1_1\n날짜는 바뀔 수 있어요. 공식 안내
- 를 확인하세요.
+ 를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/acts-de
+ gree/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -32,7 +34,8 @@ DTEND;VALUE=DATE:20270109
 SUMMARY:접수 마감: 감리회 선교사자녀 장학생
 DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
  b5%ad-%ea%b2%8c%ec%8b%9c%ed%8c%90?mode=detail&pid=198119\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/kmc-mk/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -43,7 +46,8 @@ DTEND;VALUE=DATE:20270109
 SUMMARY:접수 마감: ACTS 선교학 학위과정
 DESCRIPTION:https://www.acts.ac.kr/modules/board/bd_list.asp?id=grad_adm_
  notice&left=admission1_1\n날짜는 바뀔 수 있어요. 공식 안내
- 를 확인하세요.
+ 를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/acts-de
+ gree/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -53,7 +57,8 @@ DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:접수 마감: 온라인 야간 BEDTC
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=seminar\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/night-bedtc/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -64,7 +69,8 @@ DTEND;VALUE=DATE:20270115
 SUMMARY:접수 시작: 감리회 선교사 인준심사 (서류)
 DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
  b5%ad-%ea%b2%8c%ec%8b%9c%ed%8c%90?mode=detail&pid=198367\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/kmc-review/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -75,7 +81,8 @@ DTEND;VALUE=DATE:20270115
 SUMMARY:접수 마감: 감리회 선교사 인준심사 (서류)
 DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
  b5%ad-%ea%b2%8c%ec%8b%9c%ed%8c%90?mode=detail&pid=198367\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/kmc-review/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -85,7 +92,8 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:접수 마감: GMS 선교사훈련원(GMTI)
 DESCRIPTION:https://gms.kr/bbs/board.php?bo_table=444\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/gmti/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -95,7 +103,8 @@ DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:접수 마감: 예수전도단 DTS (홍천 1차)
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://seongyojadeul.com/c/ywam-dts/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -105,7 +114,8 @@ DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:접수 마감: 서울 목회자 DTS
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://seongyojadeul.com/c/pastor-dts/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -115,7 +125,8 @@ DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:접수 마감: 예수전도단 DTS (홍천 2차)
 DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://seongyojadeul.com/c/ywam-dts/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -125,7 +136,8 @@ DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:접수 마감: 바울선교회 장기선교사
 DESCRIPTION:https://www.bauri.org/sub.php?menu_number=538\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/bauri-long/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

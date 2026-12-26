@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:기장 영성목회 리트릿
+BEGIN:VEVENT
+UID:prok-retreat-look-2027@mission.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:기장 영성목회 리트릿 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.11.2에 열렸어요.\nhttp://www.prokhs
+ d.com/gnu/bbs/board.php?bo_table=s7_1&wr_id=42\n정리한 쪽: https://s
+ eongyojadeul.com/c/prok-retreat/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:기장 영성목회 리트릿 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

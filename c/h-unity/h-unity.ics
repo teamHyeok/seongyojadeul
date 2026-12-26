@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:신청 마감: H-UNITY 청소년 · 청년 캠프
 DESCRIPTION:https://www.nocutnews.co.kr/news/6623725\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/h-unity/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: H-UNITY 청소년 · 청년 캠프
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:신청 마감: H-UNITY 청소년 · 청년 캠프
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:H-UNITY 청소년 · 청년 캠프
 DESCRIPTION:https://www.nocutnews.co.kr/news/6623725\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/h-unity/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:H-UNITY 청소년 · 청년 캠프
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:H-UNITY 청소년 · 청년 캠프

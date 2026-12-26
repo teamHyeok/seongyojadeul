@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:WECnTalk
+BEGIN:VEVENT
+UID:wecntalk-look-2027@mission.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:WECnTalk 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.10에 접수를 마감했어요.\nhttp
+ s://missionkorea.org/portfolio-items/wec_2026-2nd-wecntalk/\n정리한 
+ 쪽: https://seongyojadeul.com/c/wecntalk/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WECnTalk 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
