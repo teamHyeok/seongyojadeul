@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:기성 충청·호남·영남 청소년 연합수련회
+BEGIN:VEVENT
+UID:kehc-winter-youth-day-20270114-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:기성 충청·호남·영남 청소년 연합수련회 (충청·
+ 호남)
+DESCRIPTION:대전 배재대학교\nhttps://www.kehcnews.co.kr/news/artic
+ leViewAmp.html?idxno=159704\n날짜는 바뀔 수 있어요. 공식 안
+ 내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/kehc
+ -winter-youth/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:기성 충청·호남·영남 청소년 연합수련회 (충
+ 청·호남)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:기성 충청·호남·영남 청소년 연합수련회 (충
+ 청·호남)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kehc-winter-youth-day-20270127-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:기성 충청·호남·영남 청소년 연합수련회 (영남)
+DESCRIPTION:경주 교원드림센터\nhttps://www.kehcnews.co.kr/news/ar
+ ticleViewAmp.html?idxno=159704\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/k
+ ehc-winter-youth/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:기성 충청·호남·영남 청소년 연합수련회 (영
+ 남)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:기성 충청·호남·영남 청소년 연합수련회 (영
+ 남)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

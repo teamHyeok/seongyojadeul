@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:모퉁이돌 청소년 영어성경캠프
+BEGIN:VEVENT
+UID:cornerstone-teen-close-20270114@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:신청 마감: 모퉁이돌 청소년 영어성경캠프
+DESCRIPTION:https://cornerstone.or.kr/event/74conference\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/cornerstone-teen/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 모퉁이돌 청소년 영어성경캠프
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 모퉁이돌 청소년 영어성경캠프
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cornerstone-teen-day-20270119@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:모퉁이돌 청소년 영어성경캠프
+DESCRIPTION:소망수양관\nhttps://cornerstone.or.kr/event/74conference
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/cornerstone-teen/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:모퉁이돌 청소년 영어성경캠프
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:모퉁이돌 청소년 영어성경캠프
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:선교자들 목회자·선교사 훈련과 지원 조건
+BEGIN:VEVENT
+UID:gbt-explorer-close-20261231@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:접수 마감: GBT 캐나다 선교 인턴십
+DESCRIPTION:https://www.gbt.or.kr/app/bbs/board.php?bo_table=involve1\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/gbt-explorer/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:night-bedtc-close-20270109@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:접수 마감: 온라인 야간 BEDTC
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=seminar\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/night-bedtc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gmti-close-20270129@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:접수 마감: GMS 선교사훈련원(GMTI)
+DESCRIPTION:https://gms.kr/bbs/board.php?bo_table=444\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/gmti/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ptc-academy-close-20270131@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:접수 마감: PTC 목회자 아카데미와 사모반
+DESCRIPTION:https://hptc.co.kr/news/?bmode=view&idx=174959443\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/ptc-academy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:camp-gbt-close-20270131@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:접수 마감: 캠프GBT 성경 번역 훈련
+DESCRIPTION:https://www.gbt.or.kr/app/bbs/board.php?bo_table=involve1\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/camp-gbt/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:goyang-besbs-close-20270213@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:접수 마감: 고양 BESBS 신약과정
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=school\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://seongyojadeul.com/c/goyang-besbs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ywam-dts-close-20270228@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:접수 마감: 예수전도단 DTS (홍천 1차)
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://seongyojadeul.com/c/ywam-dts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pastor-dts-close-20270228@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:접수 마감: 서울 목회자 DTS
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://seongyojadeul.com/c/pastor-dts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ywam-dts-close-20270328@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:접수 마감: 예수전도단 DTS (홍천 2차)
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://seongyojadeul.com/c/ywam-dts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bauri-long-close-20270730@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:접수 마감: 바울선교회 장기선교사
+DESCRIPTION:https://www.bauri.org/sub.php?menu_number=538\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/bauri-long/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

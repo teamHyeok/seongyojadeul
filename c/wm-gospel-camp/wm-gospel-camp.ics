@@ -4,44 +4,44 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:월드미션 복음캠프
 BEGIN:VEVENT
-UID:wm-gospel-camp-day-20270121@mission.gadeul
-DTSTAMP:20261226T000000Z
+UID:wm-gospel-camp-day-20270121-0@mission.gadeul
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270124
-SUMMARY:월드미션 복음캠프
+SUMMARY:월드미션 복음캠프 (1차(마감))
 DESCRIPTION:백석대학교\nhttps://wmcamp.net/\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
  ngyojadeul.com/c/wm-gospel-camp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:월드미션 복음캠프
+DESCRIPTION:월드미션 복음캠프 (1차(마감))
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:월드미션 복음캠프
+DESCRIPTION:월드미션 복음캠프 (1차(마감))
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wm-gospel-camp-day-20270125@mission.gadeul
-DTSTAMP:20261226T000000Z
+UID:wm-gospel-camp-day-20270125-1@mission.gadeul
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270128
-SUMMARY:월드미션 복음캠프
+SUMMARY:월드미션 복음캠프 (2차)
 DESCRIPTION:백석대학교\nhttps://wmcamp.net/\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
  ngyojadeul.com/c/wm-gospel-camp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:월드미션 복음캠프
+DESCRIPTION:월드미션 복음캠프 (2차)
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:월드미션 복음캠프
+DESCRIPTION:월드미션 복음캠프 (2차)
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT

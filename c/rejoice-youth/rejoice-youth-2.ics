@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:리조이스 청소년 예배캠프
+BEGIN:VEVENT
+UID:rejoice-youth-day-20270118-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:리조이스 청소년 예배캠프 (서울)
+DESCRIPTION:장로회신학대학교\nhttps://www.c4c.or.kr/main/sub.html
+ ?boardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/
+ rejoice-youth/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:리조이스 청소년 예배캠프 (서울)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:리조이스 청소년 예배캠프 (서울)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

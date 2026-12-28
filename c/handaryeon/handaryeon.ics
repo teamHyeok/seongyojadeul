@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:세계로 한다련 겨울캠프
+BEGIN:VEVENT
+UID:handaryeon-close-20270106@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:신청 마감: 세계로 한다련 겨울캠프
+DESCRIPTION:https://www.handaryeon.com/camp_order\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
+ ngyojadeul.com/c/handaryeon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 세계로 한다련 겨울캠프
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 세계로 한다련 겨울캠프
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:handaryeon-day-20270111@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:세계로 한다련 겨울캠프
+DESCRIPTION:세계로교회\nhttps://www.handaryeon.com/camp_order\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/handaryeon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:세계로 한다련 겨울캠프
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:세계로 한다련 겨울캠프
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

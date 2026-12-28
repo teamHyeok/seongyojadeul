@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:선교자들 청소년 수련회 일정과 참가비
 BEGIN:VEVENT
 UID:zenlight-camp-close-20261231@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:신청 마감: 젠라이트 청소년 영성수련회
@@ -16,7 +16,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270104-0@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:SFC 겨울중고생대회 (부산중부)
@@ -26,8 +26,19 @@ DESCRIPTION:열린교회\nhttps://sfc.or.kr/notice/121417\n날짜는 바
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ecu-winter-day-20270104@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270110
+SUMMARY:ECU 대학생 겨울수련회
+DESCRIPTION:청풍유스호스텔\nhttps://ecukorea.com/2027-winter\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/ecu-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:h-unity-close-20270106@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:신청 마감: H-UNITY 청소년 · 청년 캠프
@@ -37,8 +48,41 @@ DESCRIPTION:https://www.nocutnews.co.kr/news/6623725\n날짜는 바뀔
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:handaryeon-close-20270106@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:신청 마감: 세계로 한다련 겨울캠프
+DESCRIPTION:https://www.handaryeon.com/camp_order\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
+ ngyojadeul.com/c/handaryeon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ywam-winter-day-20270107-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270110
+SUMMARY:예수전도단 겨울 유스캠프 (1차)
+DESCRIPTION:한동대학교\nhttps://youthcamp.kr/\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
+ ngyojadeul.com/c/ywam-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolbi-english-day-20270108@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270117
+SUMMARY:월코 제주 국제 영어캠프
+DESCRIPTION:제주 월비연수원\nhttps://wolko.org/camp-register/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/wolbi-english/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:zenlight-camp-day-20270111@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:젠라이트 청소년 영성수련회
@@ -49,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270111-1@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:SFC 겨울중고생대회 (경기북부)
@@ -60,7 +104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270111-2@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:SFC 겨울중고생대회 (부산)
@@ -71,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270111-3@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:SFC 겨울중고생대회 (부산동부)
@@ -82,7 +126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:h-unity-day-20270111@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:H-UNITY 청소년 · 청년 캠프
@@ -92,8 +136,19 @@ DESCRIPTION:연세대 미래캠퍼스\nhttps://www.nocutnews.co.kr/news/6
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:handaryeon-day-20270111@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:세계로 한다련 겨울캠프
+DESCRIPTION:세계로교회\nhttps://www.handaryeon.com/camp_order\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/handaryeon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kbc-pkmk-day-20270111@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:침례교 PK · MK 영성수련회
@@ -103,8 +158,31 @@ DESCRIPTION:속리산 포레스트\nhttps://www.koreabaptist.or.kr/Board/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:happy-shoulder-day-20270111-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270114
+SUMMARY:행복한마을 어깨동무 캠프 (22회)
+DESCRIPTION:사랑의교회 안성수양관\nhttps://happyvillage.kr/noti
+ ce/2026-11-17-2027-%EA%B2%A8%EC%9A%B8%EC%BA%A0%ED%94%84-%EB%AA%A8%EC%A7%
+ 91/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://seongyojadeul.com/c/happy-shoulder/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolko-english-day-20270111@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270117
+SUMMARY:월코 평택 영어캠프
+DESCRIPTION:월코센터\nhttps://wolko.org/camp-register/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/wolko-english/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270112-4@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270115
 SUMMARY:SFC 겨울중고생대회 (울산 · 울산남부)
@@ -115,7 +193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270112-5@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270116
 SUMMARY:SFC 겨울중고생대회 (경남남부)
@@ -126,7 +204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270112-6@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270116
 SUMMARY:SFC 겨울중고생대회 (경남남마산 · 경남마산)
@@ -137,7 +215,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270112-7@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270116
 SUMMARY:SFC 겨울중고생대회 (경북동부)
@@ -148,7 +226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270112-8@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270116
 SUMMARY:SFC 겨울중고생대회 (경북서부 · 경북중부 · 대구
@@ -160,7 +238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270113-9@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270117
 SUMMARY:SFC 겨울중고생대회 (서울서부)
@@ -171,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270113-10@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270117
 SUMMARY:SFC 겨울중고생대회 (충청동부 · 충청서부)
@@ -182,7 +260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:visioncamp-youth-close-20270113@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270113T140000Z
 DTEND:20270113T143000Z
 SUMMARY:신청 마감: 비전캠프 청소년
@@ -193,18 +271,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270114-11@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270117
 SUMMARY:SFC 겨울중고생대회 (전남동부 · 전라 · 전북)
-DESCRIPTION:국립청소년바이오생명센터\nhttps://sfc.or.kr/notic
- e/121417\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.\n정리한 쪽: https://seongyojadeul.com/c/sfc-winter-youth/
+DESCRIPTION:청소년바이오생명센터\nhttps://sfc.or.kr/notice/1214
+ 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://seongyojadeul.com/c/sfc-winter-youth/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:visioncamp-youth-day-20270114@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270117
 SUMMARY:비전캠프 청소년
@@ -214,8 +292,55 @@ DESCRIPTION:중부대 충청캠퍼스\nhttps://www.visioncamp.com/youth/o
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cornerstone-teen-close-20270114@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:신청 마감: 모퉁이돌 청소년 영어성경캠프
+DESCRIPTION:https://cornerstone.or.kr/event/74conference\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/cornerstone-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kehc-winter-youth-day-20270114-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:기성 충청·호남·영남 청소년 연합수련회 (충청·
+ 호남)
+DESCRIPTION:대전 배재대학교\nhttps://www.kehcnews.co.kr/news/artic
+ leViewAmp.html?idxno=159704\n날짜는 바뀔 수 있어요. 공식 안
+ 내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/kehc
+ -winter-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rejoice-youth-day-20270114-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:리조이스 청소년 예배캠프 (제주(마감))
+DESCRIPTION:부영청소년수련원\nhttps://www.c4c.or.kr/main/sub.html
+ ?boardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/
+ rejoice-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:joy-teen-day-20270114@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:visioncamp-youth-close-20270117@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270117T140000Z
 DTEND:20270117T143000Z
 SUMMARY:신청 마감: 비전캠프 청소년
@@ -226,7 +351,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270118-12@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270121
 SUMMARY:SFC 겨울중고생대회 (부산서부)
@@ -237,7 +362,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270118-13@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270121
 SUMMARY:SFC 겨울중고생대회 (제주)
@@ -248,7 +373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:visioncamp-youth-day-20270118@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270121
 SUMMARY:비전캠프 청소년
@@ -258,8 +383,65 @@ DESCRIPTION:중부대 충청캠퍼스\nhttps://www.visioncamp.com/youth/o
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rejoice-youth-day-20270118-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:리조이스 청소년 예배캠프 (서울)
+DESCRIPTION:장로회신학대학교\nhttps://www.c4c.or.kr/main/sub.html
+ ?boardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/
+ rejoice-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:juba-youth-day-20270118-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:주바라기 청소년 선교비전캠프 (1차)
+DESCRIPTION:목원대학교\nhttps://juba.co.kr/kor/sub/?cg01_idx=28&cg02
+ _idx=121&pmode=view&table_idx=4605\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com
+ /c/juba-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deoham-day-20270118-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:더함캠프 (4회)
+DESCRIPTION:감리교신학대학교\nhttps://www.onministry.co.kr/deoham
+ camp4-guide\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.\n정리한 쪽: https://seongyojadeul.com/c/deoham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolbi-momentum-day-20270118-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:월코 제주 모멘텀 캠프 (1차)
+DESCRIPTION:제주 월비연수원\nhttps://wolko.org/camp-register/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/wolbi-momentum/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:su-honam-teen-day-20270118@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:성서유니온 청소년 등잔불
+DESCRIPTION:동신수양관\nhttps://pf.kakao.com/_rxoTlK/contents/posts/
+ 115436415\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/su-honam-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270119-14@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270123
 SUMMARY:SFC 겨울중고생대회 (경남서부)
@@ -270,7 +452,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270119-15@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270123
 SUMMARY:SFC 겨울중고생대회 (경남중부)
@@ -281,7 +463,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270119-16@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270123
 SUMMARY:SFC 겨울중고생대회 (대구서부)
@@ -291,8 +473,19 @@ DESCRIPTION:경북청소년수련원\nhttps://sfc.or.kr/notice/121417\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cornerstone-teen-day-20270119@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:모퉁이돌 청소년 영어성경캠프
+DESCRIPTION:소망수양관\nhttps://cornerstone.or.kr/event/74conference
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/cornerstone-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270120-17@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270123
 SUMMARY:SFC 겨울중고생대회 (강원)
@@ -303,7 +496,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270121-18@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270124
 SUMMARY:SFC 겨울중고생대회 (부산남부)
@@ -314,7 +507,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270121-19@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270124
 SUMMARY:SFC 겨울중고생대회 (서울남부 · 서울중부)
@@ -324,19 +517,86 @@ DESCRIPTION:광림수도원\nhttps://sfc.or.kr/notice/121417\n날짜는
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wm-gospel-camp-day-20270121@mission.gadeul
-DTSTAMP:20261228T000000Z
+UID:ywam-winter-day-20270121-1@mission.gadeul
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270124
-SUMMARY:월드미션 복음캠프
+SUMMARY:예수전도단 겨울 유스캠프 (2차)
+DESCRIPTION:https://youthcamp.kr/\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/
+ ywam-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:joy-teen-day-20270121@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:juba-youth-day-20270121-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:주바라기 청소년 선교비전캠프 (2차)
+DESCRIPTION:목원대학교\nhttps://juba.co.kr/kor/sub/?cg01_idx=28&cg02
+ _idx=121&pmode=view&table_idx=4605\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com
+ /c/juba-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolbi-momentum-day-20270121-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:월코 제주 모멘텀 캠프 (2차)
+DESCRIPTION:제주 월비연수원\nhttps://wolko.org/camp-register/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/wolbi-momentum/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wm-gospel-camp-day-20270121-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:월드미션 복음캠프 (1차(마감))
 DESCRIPTION:백석대학교\nhttps://wmcamp.net/\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
  ngyojadeul.com/c/wm-gospel-camp/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wemission-winter-day-20270121-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:위미션 겨울 청소년캠프 (1차 워십)
+DESCRIPTION:동양대 영주캠퍼스\nhttps://wemission.com/thiscamp/\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/wemission-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameless-winter-day-20270121-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:네임리스 청소년·청년 캠프 (28차)
+DESCRIPTION:배재대 스포렉스홀\nhttps://nameless.or.kr/pages/camp2
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/nameless-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270125-20@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270128
 SUMMARY:SFC 겨울중고생대회 (경기동부 · 경기서부 · 경기
@@ -348,7 +608,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:visioncamp-youth-close-20270125@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270125T140000Z
 DTEND:20270125T143000Z
 SUMMARY:신청 마감: 비전캠프 청소년
@@ -358,19 +618,76 @@ DESCRIPTION:https://www.visioncamp.com/youth/overview\n날짜는 바뀔
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wm-gospel-camp-day-20270125@mission.gadeul
-DTSTAMP:20261228T000000Z
+UID:rejoice-youth-day-20270125-2@mission.gadeul
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270128
-SUMMARY:월드미션 복음캠프
+SUMMARY:리조이스 청소년 예배캠프 (부산권)
+DESCRIPTION:부산장신대학교\nhttps://www.c4c.or.kr/main/sub.html?bo
+ ardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/r
+ ejoice-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:joy-teen-day-20270125@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:juba-youth-day-20270125-2@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:주바라기 청소년 선교비전캠프 (3차)
+DESCRIPTION:목원대학교\nhttps://juba.co.kr/kor/sub/?cg01_idx=28&cg02
+ _idx=121&pmode=view&table_idx=4605\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com
+ /c/juba-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wm-gospel-camp-day-20270125-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:월드미션 복음캠프 (2차)
 DESCRIPTION:백석대학교\nhttps://wmcamp.net/\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
  ngyojadeul.com/c/wm-gospel-camp/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wemission-winter-day-20270125-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:위미션 겨울 청소년캠프 (2차 진로)
+DESCRIPTION:동양대 영주캠퍼스\nhttps://wemission.com/thiscamp/\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/wemission-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameless-winter-day-20270125-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:네임리스 청소년·청년 캠프 (29차)
+DESCRIPTION:배재대 스포렉스홀\nhttps://nameless.or.kr/pages/camp2
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/nameless-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270126-21@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270130
 SUMMARY:SFC 겨울중고생대회 (경남김해)
@@ -381,7 +698,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:visioncamp-youth-day-20270126@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270129
 SUMMARY:비전캠프 청소년
@@ -391,8 +708,19 @@ DESCRIPTION:중부대 충청캠퍼스\nhttps://www.visioncamp.com/youth/o
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:isaiah-winter-day-20270126-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:아이자야씩스티원 겨울 컨퍼런스 (공식 신청)
+DESCRIPTION:고양 킨텍스 제2전시장 9홀\nhttps://event-us.kr/i6ty
+ one/event\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/isaiah-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270127-22@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270131
 SUMMARY:SFC 겨울중고생대회 (경남)
@@ -403,7 +731,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270127-23@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270131
 SUMMARY:SFC 겨울중고생대회 (경남진주)
@@ -414,7 +742,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:visioncamp-youth-close-20270127@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270127T140000Z
 DTEND:20270127T143000Z
 SUMMARY:신청 마감: 비전캠프 청소년
@@ -424,8 +752,20 @@ DESCRIPTION:https://www.visioncamp.com/youth/overview\n날짜는 바뀔
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kehc-winter-youth-day-20270127-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:기성 충청·호남·영남 청소년 연합수련회 (영남)
+DESCRIPTION:경주 교원드림센터\nhttps://www.kehcnews.co.kr/news/ar
+ ticleViewAmp.html?idxno=159704\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/k
+ ehc-winter-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:visioncamp-youth-day-20270128@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270131
 SUMMARY:비전캠프 청소년
@@ -435,8 +775,53 @@ DESCRIPTION:중부대 충청캠퍼스\nhttps://www.visioncamp.com/youth/o
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rejoice-youth-day-20270128-3@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:리조이스 청소년 예배캠프 (대전)
+DESCRIPTION:대전신학대학교\nhttps://www.c4c.or.kr/main/sub.html?bo
+ ardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/r
+ ejoice-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wemission-winter-day-20270128-2@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:위미션 겨울 청소년캠프 (3차 워십)
+DESCRIPTION:동양대 영주캠퍼스\nhttps://wemission.com/thiscamp/\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/wemission-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameless-winter-day-20270128-2@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:네임리스 청소년·청년 캠프 (30차)
+DESCRIPTION:배재대 스포렉스홀\nhttps://nameless.or.kr/pages/camp2
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/nameless-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolko-unity-day-20270128@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:월코·교회 연합 캠프
+DESCRIPTION:시흥중앙교회 수양관\nhttps://wolko.org/camp-register
+ /\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://seongyojadeul.com/c/wolko-unity/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jeonbuk-oneday-day-20270130@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:전북제일노회 원데이캠프
@@ -446,8 +831,20 @@ DESCRIPTION:예본교회\nhttps://wmcamp.net/forum/view/1573957\n날짜
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rejoice-youth-day-20270201-4@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:리조이스 청소년 예배캠프 (광주·호남)
+DESCRIPTION:호남신학대학교\nhttps://www.c4c.or.kr/main/sub.html?bo
+ ardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/r
+ ejoice-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ivf-youth-camp-close-20270205@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270205T090000Z
 DTEND:20270205T093000Z
 SUMMARY:신청 마감: IVF 청소년 겨울캠프
@@ -457,8 +854,19 @@ DESCRIPTION:https://www.ivf.or.kr/board/bbs/board.php?bo_table=3_story_4&
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:joy-teen-day-20270211@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ivf-youth-camp-day-20270215@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270218
 SUMMARY:IVF 청소년 겨울캠프
@@ -470,7 +878,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wm-oneday-day-20270220@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:월드미션 원데이캠프
@@ -480,8 +888,20 @@ DESCRIPTION:효행중앙교회\nhttps://wmcamp.net/\n날짜는 바뀔 수
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:happy-pk-day-20270222-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:행복한마을 PK 캠프 (34회)
+DESCRIPTION:사랑의교회 안성수양관\nhttps://happyvillage.kr/noti
+ ce/2026-12-22-2027-pk%EC%BA%A0%ED%94%84-34%ED%9A%8C/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/happy-pk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wm-oneday-day-20270227@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:월드미션 원데이캠프
@@ -492,7 +912,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wm-oneday-day-20270301@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:월드미션 원데이캠프

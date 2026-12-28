@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:선교자들 2월 겨울 수련회와 캠프 일정
+BEGIN:VEVENT
+UID:rejoice-youth-day-20270114-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:리조이스 청소년 예배캠프 (제주(마감))
+DESCRIPTION:부영청소년수련원\nhttps://www.c4c.or.kr/main/sub.html
+ ?boardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/
+ rejoice-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:joy-teen-day-20270114@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rejoice-youth-day-20270118-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:리조이스 청소년 예배캠프 (서울)
+DESCRIPTION:장로회신학대학교\nhttps://www.c4c.or.kr/main/sub.html
+ ?boardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/
+ rejoice-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:joy-teen-day-20270121@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rejoice-youth-day-20270125-2@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:리조이스 청소년 예배캠프 (부산권)
+DESCRIPTION:부산장신대학교\nhttps://www.c4c.or.kr/main/sub.html?bo
+ ardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/r
+ ejoice-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:joy-teen-day-20270125@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rejoice-youth-day-20270128-3@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:리조이스 청소년 예배캠프 (대전)
+DESCRIPTION:대전신학대학교\nhttps://www.c4c.or.kr/main/sub.html?bo
+ ardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/r
+ ejoice-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rejoice-youth-day-20270201-4@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:리조이스 청소년 예배캠프 (광주·호남)
+DESCRIPTION:호남신학대학교\nhttps://www.c4c.or.kr/main/sub.html?bo
+ ardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/r
+ ejoice-youth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-reentry-day-20270201@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:MK코리아 겨울 청년캠프
+DESCRIPTION:https://mkkorea.org/%EC%B2%AD%EB%85%84%EC%BA%A0%ED%94%84/\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/mk-reentry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameless-kids-day-20270201-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:네임리스 키즈캠프 (5차)
+DESCRIPTION:배재대 스포렉스홀\nhttps://nameless.or.kr/pages/kids1
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/nameless-kids/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ivf-youth-camp-close-20270205@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART:20270205T090000Z
+DTEND:20270205T093000Z
+SUMMARY:신청 마감: IVF 청소년 겨울캠프
+DESCRIPTION:https://www.ivf.or.kr/board/bbs/board.php?bo_table=3_story_4&
+ wr_id=114\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/ivf-youth-camp/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:joy-teen-day-20270211@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ivf-youth-camp-day-20270215@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:IVF 청소년 겨울캠프
+DESCRIPTION:오륜비전빌리지\nhttps://www.ivf.or.kr/board/bbs/board.
+ php?bo_table=3_story_4&wr_id=114\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/
+ ivf-youth-camp/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tag-seogwipo-day-20270219@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270221
+SUMMARY:서귀포 청년 연합 동계수련회 태그
+DESCRIPTION:샤모니리조트\nhttps://www.todayn.net/news/articleView.h
+ tml?idxno=432853\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/tag-seogwipo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wm-oneday-day-20270220@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:월드미션 원데이캠프
+DESCRIPTION:효행중앙교회\nhttps://wmcamp.net/\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://se
+ ongyojadeul.com/c/wm-oneday/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:happy-pk-day-20270222-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:행복한마을 PK 캠프 (34회)
+DESCRIPTION:사랑의교회 안성수양관\nhttps://happyvillage.kr/noti
+ ce/2026-12-22-2027-pk%EC%BA%A0%ED%94%84-34%ED%9A%8C/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/happy-pk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gbt-jeju-day-20270224@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:GBT 제주비전워크
+DESCRIPTION:제주 JATC 훈련센터\nhttps://sites.google.com/gbt.or.kr/
+ apply/programs/%EC%A0%9C%EC%A3%BC%EB%B9%84%EC%A0%84%EC%9B%8C%ED%81%AC?au
+ thuser=0\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/gbt-jeju/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wm-oneday-day-20270227@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:월드미션 원데이캠프
+DESCRIPTION:효행중앙교회\nhttps://wmcamp.net/\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://se
+ ongyojadeul.com/c/wm-oneday/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wm-oneday-day-20270301@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:월드미션 원데이캠프
+DESCRIPTION:효행중앙교회\nhttps://wmcamp.net/\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://se
+ ongyojadeul.com/c/wm-oneday/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

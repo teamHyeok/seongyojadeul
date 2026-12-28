@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:주바라기 청년대학 선교비전캠프
+BEGIN:VEVENT
+UID:juba-young-day-20270128@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:주바라기 청년대학 선교비전캠프
+DESCRIPTION:목원대학교\nhttps://juba.co.kr/kor/sub/?cg01_idx=28&cg02
+ _idx=121&pmode=view&table_idx=4605\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com
+ /c/juba-young/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:주바라기 청년대학 선교비전캠프
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:주바라기 청년대학 선교비전캠프
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

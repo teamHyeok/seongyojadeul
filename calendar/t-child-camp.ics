@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:선교자들 겨울 어린이 캠프와 보호자 참가 조
+ 건
+BEGIN:VEVENT
+UID:handaryeon-close-20270106@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:신청 마감: 세계로 한다련 겨울캠프
+DESCRIPTION:https://www.handaryeon.com/camp_order\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
+ ngyojadeul.com/c/handaryeon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:handaryeon-day-20270111@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+SUMMARY:세계로 한다련 겨울캠프
+DESCRIPTION:세계로교회\nhttps://www.handaryeon.com/camp_order\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/handaryeon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolko-english-day-20270111@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270117
+SUMMARY:월코 평택 영어캠프
+DESCRIPTION:월코센터\nhttps://wolko.org/camp-register/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/wolko-english/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cornerstone-kids-close-20270114@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:신청 마감: 모퉁이돌 어린이 선교캠프
+DESCRIPTION:https://cornerstone.or.kr/event/74conference\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/cornerstone-kids/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolbi-momentum-day-20270118-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:월코 제주 모멘텀 캠프 (1차)
+DESCRIPTION:제주 월비연수원\nhttps://wolko.org/camp-register/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/wolbi-momentum/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:su-honam-teen-day-20270118@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:성서유니온 청소년 등잔불
+DESCRIPTION:동신수양관\nhttps://pf.kakao.com/_rxoTlK/contents/posts/
+ 115436415\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/su-honam-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cornerstone-kids-day-20270119@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:모퉁이돌 어린이 선교캠프
+DESCRIPTION:소망수양관\nhttps://cornerstone.or.kr/event/74conference
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/cornerstone-kids/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolbi-momentum-day-20270121-1@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:월코 제주 모멘텀 캠프 (2차)
+DESCRIPTION:제주 월비연수원\nhttps://wolko.org/camp-register/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/wolbi-momentum/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:visioncamp-kids-close-20270123@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART:20270123T140000Z
+DTEND:20270123T143000Z
+SUMMARY:신청 마감: 비전캠프 키즈
+DESCRIPTION:https://www.visioncamp.com/kids/overview\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/visioncamp-kids/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:visioncamp-kids-day-20270124@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270127
+SUMMARY:비전캠프 키즈
+DESCRIPTION:중부대 충청캠퍼스\nhttps://www.visioncamp.com/kids/ov
+ erview\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요
+ .\n정리한 쪽: https://seongyojadeul.com/c/visioncamp-kids/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameless-kids-day-20270201-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:네임리스 키즈캠프 (5차)
+DESCRIPTION:배재대 스포렉스홀\nhttps://nameless.or.kr/pages/kids1
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/nameless-kids/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

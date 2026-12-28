@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:SFC 겨울중고생대회
 BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270114-11@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270117
 SUMMARY:SFC 겨울중고생대회 (전남동부 · 전라 · 전북)
-DESCRIPTION:국립청소년바이오생명센터\nhttps://sfc.or.kr/notic
- e/121417\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.\n정리한 쪽: https://seongyojadeul.com/c/sfc-winter-youth/
+DESCRIPTION:청소년바이오생명센터\nhttps://sfc.or.kr/notice/1214
+ 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://seongyojadeul.com/c/sfc-winter-youth/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

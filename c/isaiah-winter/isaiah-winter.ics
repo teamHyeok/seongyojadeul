@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:아이자야씩스티원 겨울 컨퍼런스
+BEGIN:VEVENT
+UID:isaiah-winter-day-20270126-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:아이자야씩스티원 겨울 컨퍼런스 (공식 신청)
+DESCRIPTION:고양 킨텍스 제2전시장 9홀\nhttps://event-us.kr/i6ty
+ one/event\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/isaiah-winter/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:아이자야씩스티원 겨울 컨퍼런스 (공식 신청)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:아이자야씩스티원 겨울 컨퍼런스 (공식 신청)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

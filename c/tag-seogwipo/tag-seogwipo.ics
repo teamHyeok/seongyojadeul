@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서귀포 청년 연합 동계수련회 태그
+BEGIN:VEVENT
+UID:tag-seogwipo-day-20270219@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270221
+SUMMARY:서귀포 청년 연합 동계수련회 태그
+DESCRIPTION:샤모니리조트\nhttps://www.todayn.net/news/articleView.h
+ tml?idxno=432853\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/tag-seogwipo/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서귀포 청년 연합 동계수련회 태그
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서귀포 청년 연합 동계수련회 태그
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

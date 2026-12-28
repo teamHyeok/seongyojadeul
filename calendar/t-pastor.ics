@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:선교자들 목회자 훈련과 가족 수련회
+BEGIN:VEVENT
+UID:kbc-pkmk-day-20270111@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270114
+SUMMARY:침례교 PK · MK 영성수련회
+DESCRIPTION:속리산 포레스트\nhttps://www.koreabaptist.or.kr/Board/
+ Detail/21315/710896\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/kbc-pkmk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mpkc-winter-young-close-20270121@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART:20270121T120000Z
+DTEND:20270121T123000Z
+SUMMARY:신청 마감: MPKC 겨울 청년 캠프
+DESCRIPTION:https://mpkc.kr/events/3\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com
+ /c/mpkc-winter-young/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mpkc-winter-young-day-20270128@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:MPKC 겨울 청년 캠프
+DESCRIPTION:동선교회\nhttps://mpkc.kr/events/3\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
+ ngyojadeul.com/c/mpkc-winter-young/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ptc-academy-close-20270131@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:접수 마감: PTC 목회자 아카데미와 사모반
+DESCRIPTION:https://hptc.co.kr/news/?bmode=view&idx=174959443\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/ptc-academy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-reentry-day-20270201@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:MK코리아 겨울 청년캠프
+DESCRIPTION:https://mkkorea.org/%EC%B2%AD%EB%85%84%EC%BA%A0%ED%94%84/\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/mk-reentry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:happy-pk-day-20270222-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:행복한마을 PK 캠프 (34회)
+DESCRIPTION:사랑의교회 안성수양관\nhttps://happyvillage.kr/noti
+ ce/2026-12-22-2027-pk%EC%BA%A0%ED%94%84-34%ED%9A%8C/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/happy-pk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pastor-dts-close-20270228@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:접수 마감: 서울 목회자 DTS
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=dts\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://seongyojadeul.com/c/pastor-dts/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

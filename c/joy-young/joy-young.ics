@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:조이코리아 청년대학 복음캠프
+BEGIN:VEVENT
+UID:joy-young-day-20270128@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:조이코리아 청년대학 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s8_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-young/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조이코리아 청년대학 복음캠프
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조이코리아 청년대학 복음캠프
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:캠프GBT 성경 번역 훈련
+BEGIN:VEVENT
+UID:camp-gbt-close-20270131@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:접수 마감: 캠프GBT 성경 번역 훈련
+DESCRIPTION:https://www.gbt.or.kr/app/bbs/board.php?bo_table=involve1\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/camp-gbt/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 캠프GBT 성경 번역 훈련
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 캠프GBT 성경 번역 훈련
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

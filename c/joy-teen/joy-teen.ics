@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:조이코리아 청소년 복음캠프
+BEGIN:VEVENT
+UID:joy-teen-day-20270114@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조이코리아 청소년 복음캠프
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조이코리아 청소년 복음캠프
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:joy-teen-day-20270121@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조이코리아 청소년 복음캠프
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조이코리아 청소년 복음캠프
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:joy-teen-day-20270125@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조이코리아 청소년 복음캠프
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조이코리아 청소년 복음캠프
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:joy-teen-day-20270211@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:조이코리아 청소년 복음캠프
+DESCRIPTION:호서대 아산캠퍼스\nhttps://joykorea.org/main/bbs/cont
+ ent.php?co_id=s3_2\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://seongyojadeul.com/c/joy-teen/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조이코리아 청소년 복음캠프
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조이코리아 청소년 복음캠프
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

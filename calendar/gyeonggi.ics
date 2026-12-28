@@ -6,7 +6,7 @@ X-WR-CALNAME:선교자들 경기도 수련회와 기도원\, 선교 일
  정
 BEGIN:VEVENT
 UID:jiguchon-prayer-close-20270103@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270103T060000Z
 DTEND:20270103T063000Z
 SUMMARY:신청 마감: 지구촌교회 신년기도 세미나
@@ -17,7 +17,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:alpha-prayer-day-20270104@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:신년 알파산상성회
@@ -28,9 +28,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acts-degree-open-20270104@mission.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
+DTSTAMP:20261229T000000Z
+DTSTART:20270104T000000Z
+DTEND:20270104T003000Z
 SUMMARY:접수 시작: ACTS 선교학 학위과정
 DESCRIPTION:https://www.acts.ac.kr/modules/board/bd_list.asp?id=grad_adm_
  notice&left=admission1_1\n날짜는 바뀔 수 있어요. 공식 안내
@@ -40,9 +40,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acts-degree-close-20270108@mission.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
+DTSTAMP:20261229T000000Z
+DTSTART:20270108T080000Z
+DTEND:20270108T083000Z
 SUMMARY:접수 마감: ACTS 선교학 학위과정
 DESCRIPTION:https://www.acts.ac.kr/modules/board/bd_list.asp?id=grad_adm_
  notice&left=admission1_1\n날짜는 바뀔 수 있어요. 공식 안내
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jiguchon-prayer-day-20270111@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:지구촌교회 신년기도 세미나
@@ -63,8 +63,97 @@ DESCRIPTION:필그림하우스\nhttps://www.jiguchon.or.kr/bbs/board.php?
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:happy-shoulder-day-20270111-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270114
+SUMMARY:행복한마을 어깨동무 캠프 (22회)
+DESCRIPTION:사랑의교회 안성수양관\nhttps://happyvillage.kr/noti
+ ce/2026-11-17-2027-%EA%B2%A8%EC%9A%B8%EC%BA%A0%ED%94%84-%EB%AA%A8%EC%A7%
+ 91/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://seongyojadeul.com/c/happy-shoulder/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolko-english-day-20270111@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270117
+SUMMARY:월코 평택 영어캠프
+DESCRIPTION:월코센터\nhttps://wolko.org/camp-register/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/wolko-english/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cornerstone-kids-close-20270114@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:신청 마감: 모퉁이돌 어린이 선교캠프
+DESCRIPTION:https://cornerstone.or.kr/event/74conference\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/cornerstone-kids/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cornerstone-teen-close-20270114@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:신청 마감: 모퉁이돌 청소년 영어성경캠프
+DESCRIPTION:https://cornerstone.or.kr/event/74conference\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://seongyojadeul.com/c/cornerstone-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cornerstone-kids-day-20270119@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:모퉁이돌 어린이 선교캠프
+DESCRIPTION:소망수양관\nhttps://cornerstone.or.kr/event/74conference
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/cornerstone-kids/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cornerstone-teen-day-20270119@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:모퉁이돌 청소년 영어성경캠프
+DESCRIPTION:소망수양관\nhttps://cornerstone.or.kr/event/74conference
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/cornerstone-teen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cornerstone-mission-day-20270119@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:모퉁이돌 선교캠프
+DESCRIPTION:소망수양관\nhttps://cornerstone.or.kr/event/74conference
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/cornerstone-mission/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isaiah-winter-day-20270126-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:아이자야씩스티원 겨울 컨퍼런스 (공식 신청)
+DESCRIPTION:고양 킨텍스 제2전시장 9홀\nhttps://event-us.kr/i6ty
+ one/event\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/isaiah-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gmti-close-20270129@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:접수 마감: GMS 선교사훈련원(GMTI)
@@ -74,8 +163,30 @@ DESCRIPTION:https://gms.kr/bbs/board.php?bo_table=444\n날짜는 바뀔
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ptc-academy-close-20270131@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:접수 마감: PTC 목회자 아카데미와 사모반
+DESCRIPTION:https://hptc.co.kr/news/?bmode=view&idx=174959443\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/ptc-academy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:camp-gbt-close-20270131@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:접수 마감: 캠프GBT 성경 번역 훈련
+DESCRIPTION:https://www.gbt.or.kr/app/bbs/board.php?bo_table=involve1\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/camp-gbt/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ivf-youth-camp-close-20270205@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART:20270205T090000Z
 DTEND:20270205T093000Z
 SUMMARY:신청 마감: IVF 청소년 겨울캠프
@@ -85,8 +196,19 @@ DESCRIPTION:https://www.ivf.or.kr/board/bbs/board.php?bo_table=3_story_4&
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:goyang-besbs-close-20270213@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:접수 마감: 고양 BESBS 신약과정
+DESCRIPTION:https://www.ywamkorea.org/training.php?page_id=school\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://seongyojadeul.com/c/goyang-besbs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ivf-youth-camp-day-20270215@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270218
 SUMMARY:IVF 청소년 겨울캠프
@@ -98,7 +220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wm-oneday-day-20270220@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:월드미션 원데이캠프
@@ -108,8 +230,20 @@ DESCRIPTION:효행중앙교회\nhttps://wmcamp.net/\n날짜는 바뀔 수
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:happy-pk-day-20270222-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:행복한마을 PK 캠프 (34회)
+DESCRIPTION:사랑의교회 안성수양관\nhttps://happyvillage.kr/noti
+ ce/2026-12-22-2027-pk%EC%BA%A0%ED%94%84-34%ED%9A%8C/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/happy-pk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:wm-oneday-day-20270227@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:월드미션 원데이캠프
@@ -120,7 +254,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pastor-dts-close-20270228@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:접수 마감: 서울 목회자 DTS
@@ -131,7 +265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wm-oneday-day-20270301@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:월드미션 원데이캠프

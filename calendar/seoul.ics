@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:선교자들 서울 수련회와 기도원\, 선교 일정
 BEGIN:VEVENT
 UID:kmc-review-open-20270114@mission.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+DTSTAMP:20261229T000000Z
+DTSTART:20270114T010000Z
+DTEND:20270114T013000Z
 SUMMARY:접수 시작: 감리회 선교사 인준심사 (서류)
 DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
  b5%ad-%ea%b2%8c%ec%8b%9c%ed%8c%90?mode=detail&pid=198367\n날짜는 바
@@ -17,9 +17,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kmc-review-close-20270114@mission.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+DTSTAMP:20261229T000000Z
+DTSTART:20270114T070000Z
+DTEND:20270114T073000Z
 SUMMARY:접수 마감: 감리회 선교사 인준심사 (서류)
 DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
  b5%ad-%ea%b2%8c%ec%8b%9c%ed%8c%90?mode=detail&pid=198367\n날짜는 바
@@ -28,8 +28,19 @@ DESCRIPTION:https://kmc.or.kr/hq-system/seongyogug/%ec%84%a0%ea%b5%90%ea%
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:deoham-day-20270118-0@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:더함캠프 (4회)
+DESCRIPTION:감리교신학대학교\nhttps://www.onministry.co.kr/deoham
+ camp4-guide\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.\n정리한 쪽: https://seongyojadeul.com/c/deoham/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:prayer-concert-day-20270119@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:선교한국 기도합주회
@@ -39,8 +50,54 @@ DESCRIPTION:더주님교회\nhttps://missionkorea.org\n날짜는 바뀔
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mpkc-winter-young-close-20270121@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART:20270121T120000Z
+DTEND:20270121T123000Z
+SUMMARY:신청 마감: MPKC 겨울 청년 캠프
+DESCRIPTION:https://mpkc.kr/events/3\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com
+ /c/mpkc-winter-young/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rejoice-young-day-20270121@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:리조이스 청년 예배캠프
+DESCRIPTION:장로회신학대학교\nhttps://www.c4c.or.kr/main/sub.html
+ ?boardID=www36&num=235&Mode=view\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/
+ rejoice-young/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bcm-winter-day-20270125@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+SUMMARY:BCM 겨울 캠프
+DESCRIPTION:팀수양관 반석관\nhttps://kbcm.kr/2027-bcm-%EA%B2%A8%EC
+ %9A%B8-%EC%BA%A0%ED%94%84-%EC%95%88%EB%82%B4/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seongy
+ ojadeul.com/c/bcm-winter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mpkc-winter-young-day-20270128@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:MPKC 겨울 청년 캠프
+DESCRIPTION:동선교회\nhttps://mpkc.kr/events/3\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
+ ngyojadeul.com/c/mpkc-winter-young/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:easter-service-day-20270328@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:한국교회 부활절 연합예배
@@ -51,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:missionkorea-open-20270401@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:접수 시작: 선교한국대회
@@ -62,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:missionkorea-day-20270802@mission.gadeul
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270806
 SUMMARY:선교한국대회
