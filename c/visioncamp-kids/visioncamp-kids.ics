@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270127
 SUMMARY:비전캠프 키즈
-DESCRIPTION:https://www.visioncamp.com/kids/overview\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /seongyojadeul.com/c/visioncamp-kids/
+DESCRIPTION:중부대 충청캠퍼스\nhttps://www.visioncamp.com/kids/ov
+ erview\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요
+ .\n정리한 쪽: https://seongyojadeul.com/c/visioncamp-kids/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

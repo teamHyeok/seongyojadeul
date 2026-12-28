@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:종교개혁주일
-DESCRIPTION:https://lectionary.kmc.or.kr/2027/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seongy
- ojadeul.com/c/reformation-sunday/
+DESCRIPTION:전국 교회\nhttps://lectionary.kmc.or.kr/2027/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/reformation-sunday/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

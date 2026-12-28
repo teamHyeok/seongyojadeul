@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20280703
 DTEND;VALUE=DATE:20280708
 SUMMARY:제주선교대회 JEMI2028
-DESCRIPTION:https://jemi2028.org\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/j
- emi2028/
+DESCRIPTION:새별오름\nhttps://jemi2028.org\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seongy
+ ojadeul.com/c/jemi2028/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

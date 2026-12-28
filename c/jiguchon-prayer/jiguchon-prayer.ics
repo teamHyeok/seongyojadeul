@@ -30,9 +30,10 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:지구촌교회 신년기도 세미나
-DESCRIPTION:https://www.jiguchon.or.kr/bbs/board.php?bo_table=G02&wr_id=1
- 200\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
- 정리한 쪽: https://seongyojadeul.com/c/jiguchon-prayer/
+DESCRIPTION:필그림하우스\nhttps://www.jiguchon.or.kr/bbs/board.php?
+ bo_table=G02&wr_id=1200\n날짜는 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/jigucho
+ n-prayer/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

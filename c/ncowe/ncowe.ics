@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270619
 SUMMARY:세계선교전략회의(NCOWE)
-DESCRIPTION:https://kwma.org\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/ncow
- e/
+DESCRIPTION:평창 알펜시아 · 알펜시아 컨벤션센터\nhttps://
+ kwma.org\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/ncowe/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

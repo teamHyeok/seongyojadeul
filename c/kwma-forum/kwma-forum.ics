@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:KWMA 선교 포럼
-DESCRIPTION:https://kwma.org\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/kwma
- -forum/
+DESCRIPTION:예원교회 지하 2층 원니스홀\nhttps://kwma.org\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/kwma-forum/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

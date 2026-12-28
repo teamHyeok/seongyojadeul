@@ -9,9 +9,9 @@ DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:월드미션 원데이캠프
-DESCRIPTION:https://wmcamp.net/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/w
- m-oneday/
+DESCRIPTION:효행중앙교회\nhttps://wmcamp.net/\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://se
+ ongyojadeul.com/c/wm-oneday/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -30,9 +30,9 @@ DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:월드미션 원데이캠프
-DESCRIPTION:https://wmcamp.net/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/w
- m-oneday/
+DESCRIPTION:효행중앙교회\nhttps://wmcamp.net/\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://se
+ ongyojadeul.com/c/wm-oneday/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -51,9 +51,9 @@ DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:월드미션 원데이캠프
-DESCRIPTION:https://wmcamp.net/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/w
- m-oneday/
+DESCRIPTION:효행중앙교회\nhttps://wmcamp.net/\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://se
+ ongyojadeul.com/c/wm-oneday/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -5,40 +5,40 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:선교자들 대회
 BEGIN:VEVENT
 UID:prayer-concert-day-20270119@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:선교한국 기도합주회
-DESCRIPTION:https://missionkorea.org\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com
- /c/prayer-concert/
+DESCRIPTION:더주님교회\nhttps://missionkorea.org\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /seongyojadeul.com/c/prayer-concert/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kwma-forum-day-20270121@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:KWMA 선교 포럼
-DESCRIPTION:https://kwma.org\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/kwma
- -forum/
+DESCRIPTION:예원교회 지하 2층 원니스홀\nhttps://kwma.org\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://seongyojadeul.com/c/kwma-forum/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:world-prayer-day-day-20270305@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:세계기도일
-DESCRIPTION:https://www.wdpic.org/centennial2027\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seo
- ngyojadeul.com/c/world-prayer-day/
+DESCRIPTION:전국 교회\nhttps://www.wdpic.org/centennial2027\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://seongyojadeul.com/c/world-prayer-day/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:easter-service-day-20270328@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:한국교회 부활절 연합예배
@@ -49,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:missionkorea-open-20270401@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:접수 시작: 선교한국대회
@@ -60,68 +60,68 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncowe-day-20270615@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270619
 SUMMARY:세계선교전략회의(NCOWE)
-DESCRIPTION:https://kwma.org\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/ncow
- e/
+DESCRIPTION:평창 알펜시아 · 알펜시아 컨벤션센터\nhttps://
+ kwma.org\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://seongyojadeul.com/c/ncowe/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gms-convention-day-20270630@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270704
 SUMMARY:GMS 세계선교대회
-DESCRIPTION:https://gms.kr/bbs/board.php?bo_table=120\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /seongyojadeul.com/c/gms-convention/
+DESCRIPTION:대전중앙교회\nhttps://gms.kr/bbs/board.php?bo_table=120
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://seongyojadeul.com/c/gms-convention/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:missionkorea-day-20270802@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270806
 SUMMARY:선교한국대회
-DESCRIPTION:https://missionkorea.org\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com
- /c/missionkorea/
+DESCRIPTION:서울 서초\nhttps://missionkorea.org\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://se
+ ongyojadeul.com/c/missionkorea/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reformation-sunday-day-20271031@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:종교개혁주일
-DESCRIPTION:https://lectionary.kmc.or.kr/2027/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seongy
- ojadeul.com/c/reformation-sunday/
+DESCRIPTION:전국 교회\nhttps://lectionary.kmc.or.kr/2027/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://seongyojadeul.com/c/reformation-sunday/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bible-sunday-day-20271212@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
 SUMMARY:성서주일
-DESCRIPTION:https://www.bskorea.or.kr/bbs/content.php?co_id=subpage1_3_5\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://seongyojadeul.com/c/bible-sunday/
+DESCRIPTION:전국 교회\nhttps://www.bskorea.or.kr/bbs/content.php?co_i
+ d=subpage1_3_5\n날짜는 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://seongyojadeul.com/c/bible-sunday/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jemi2028-day-20280703@mission.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20280703
 DTEND;VALUE=DATE:20280708
 SUMMARY:제주선교대회 JEMI2028
-DESCRIPTION:https://jemi2028.org\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/j
- emi2028/
+DESCRIPTION:새별오름\nhttps://jemi2028.org\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://seongy
+ ojadeul.com/c/jemi2028/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

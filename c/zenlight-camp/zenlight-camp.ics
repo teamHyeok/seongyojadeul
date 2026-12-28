@@ -30,9 +30,9 @@ DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:젠라이트 청소년 영성수련회
-DESCRIPTION:https://blog.naver.com/genlight\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://seongyoja
- deul.com/c/zenlight-camp/
+DESCRIPTION:다복리기도원\nhttps://blog.naver.com/genlight\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://seongyojadeul.com/c/zenlight-camp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
