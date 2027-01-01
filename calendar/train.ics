@@ -4,17 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:선교자들 훈련
 BEGIN:VEVENT
-UID:gbt-explorer-close-20261231@mission.gadeul
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:접수 마감: GBT 캐나다 선교 인턴십
-DESCRIPTION:https://www.gbt.or.kr/app/bbs/board.php?bo_table=involve1\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://seongyojadeul.com/c/gbt-explorer/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:acts-degree-open-20270104@mission.gadeul
 DTSTAMP:20261229T000000Z
 DTSTART:20270104T000000Z

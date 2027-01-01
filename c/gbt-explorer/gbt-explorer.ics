@@ -4,24 +4,19 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:GBT 캐나다 선교 인턴십
 BEGIN:VEVENT
-UID:gbt-explorer-close-20261231@mission.gadeul
+UID:gbt-explorer-look-2027@mission.gadeul
 DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:접수 마감: GBT 캐나다 선교 인턴십
-DESCRIPTION:https://www.gbt.or.kr/app/bbs/board.php?bo_table=involve1\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://seongyojadeul.com/c/gbt-explorer/
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:GBT 캐나다 인턴십 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.12.31에 접수를 마감했어요.\nhtt
+ ps://www.gbt.or.kr/app/bbs/board.php?bo_table=involve1\n정리한 쪽: h
+ ttps://seongyojadeul.com/c/gbt-explorer/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:접수 마감: GBT 캐나다 선교 인턴십
-TRIGGER:-P6DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:접수 마감: GBT 캐나다 선교 인턴십
-TRIGGER:-PT14H
+DESCRIPTION:GBT 캐나다 인턴십 접수 열렸는지 보기
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

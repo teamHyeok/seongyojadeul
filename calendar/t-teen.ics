@@ -4,17 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:선교자들 청소년 수련회 일정과 참가비
 BEGIN:VEVENT
-UID:zenlight-camp-close-20261231@mission.gadeul
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:신청 마감: 젠라이트 청소년 영성수련회
-DESCRIPTION:https://blog.naver.com/genlight\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://seongyoja
- deul.com/c/zenlight-camp/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270104-0@mission.gadeul
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -81,17 +70,6 @@ DESCRIPTION:제주 월비연수원\nhttps://wolko.org/camp-register/\n날
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:zenlight-camp-day-20270111@mission.gadeul
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270114
-SUMMARY:젠라이트 청소년 영성수련회
-DESCRIPTION:다복리기도원\nhttps://blog.naver.com/genlight\n날짜
- 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
- 쪽: https://seongyojadeul.com/c/zenlight-camp/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:sfc-winter-youth-day-20270111-1@mission.gadeul
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270111
@@ -155,6 +133,17 @@ SUMMARY:침례교 PK · MK 영성수련회
 DESCRIPTION:속리산 포레스트\nhttps://www.koreabaptist.or.kr/Board/
  Detail/21315/710896\n날짜는 바뀔 수 있어요. 공식 안내를 
  확인하세요.\n정리한 쪽: https://seongyojadeul.com/c/kbc-pkmk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zenlight-camp-day-20270111@mission.gadeul
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270114
+SUMMARY:젠라이트 청소년 영성수련회
+DESCRIPTION:다복리기도원\nhttps://blog.naver.com/genlight\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://seongyojadeul.com/c/zenlight-camp/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
